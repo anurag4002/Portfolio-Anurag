@@ -9,7 +9,7 @@ npm run dev      # http://localhost:3000
 npm run build    # production build
 ```
 
-## Edit content
+## Edit contents
 
 All text lives in `lib/data.ts`: hero, intro line, projects, experience, education, certifications and links.
 Project covers are drawn in `components/Cover.tsx`. Styles are in `app/globals.css`.
