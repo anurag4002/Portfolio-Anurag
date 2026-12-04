@@ -1,7 +1,7 @@
 # Anurag Mishra · Portfolio
 Single-page portfolio built with Next.js (App Router) and plain CSS.
 
-## Run
+### Run
 
 ```bash
 npm install
