@@ -26,4 +26,4 @@ Push to GitHub and import the repo on Vercel. Set `NEXT_PUBLIC_SITE_URL` to the 
 - `app/sitemap.ts`, `app/robots.ts`, generated social image in `app/opengraph-image.tsx`
 
 
-The typeface is General Sans (Indian Type Foundry, via Fontshare), self-hosted in `app/fonts`.
+The typeface is General Sans (Indian Type Foundry, via Fontshare), self-hosted in `app/fonts`
